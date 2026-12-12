@@ -1,8 +1,8 @@
 # syntax=docker/dockerfile:1
 
 # renovate: datasource=custom.alpine-rrdcached depName=alpine
-ARG ALPINE_VERSION=3.24
-ARG RRDCACHED_VERSION=1.10.2-r0
+ARG ALPINE_VERSION=3.25
+ARG RRDCACHED_VERSION=1.11.0-r0
 
 FROM alpine:${ALPINE_VERSION}
 ENV S6_BEHAVIOUR_IF_STAGE2_FAILS="2" \
